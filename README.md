@@ -5,7 +5,7 @@ ZIP entpacken und site/index.html lokal öffnen. HTML, CSS, JS, SVG und die beid
 ## Vor dem Veröffentlichen
 - config.js bearbeiten. Als Empfänger ist info@acusberatung.de eingetragen. Alle sechs Links „Leistung anfragen“ nutzen diese Adresse, mit passendem Betreff und Nachricht auf Deutsch oder Englisch. Ohne Adresse bleibt das Empfängerfeld im Mailprogramm leer. Das Formular öffnet dann das lokale Mailprogramm, in dem Besucher selbst senden. Ohne Adresse speichert es nur eine Textdatei. Kein Backend, keine automatische Zustellung.
 - In booking die vollständige HTTPS-Adresse einer eingerichteten Terminbuchungsseite hinterlegen. Ohne Link wird ein Terminwunsch im Formular vorbereitet. Verfügbarkeit in beiden Sprachen anpassen. Keine Geheimnisse im öffentlichen Code speichern.
-- impressum.html, datenschutz.html und beide en-Varianten sind Entwürfe. Durch geprüfte Texte für die tatsächliche Firma und Datenverarbeitung ersetzen. Hosting, Kontakt und ggf. Buchungsanbieter berücksichtigen.
+- Impressum und Datenschutz (DE und EN) vor Veröffentlichung prüfen. USt.-ID DE368816847 ist eingetragen. Tatsächliche Dienstleister, Aufbewahrung und ggf. Buchungsanbieter abgleichen. B2B-Richtwert der PDF-Profile prüfen.
 - Firmenname, Leistungsangebot, Skills, PDF-Profile und kostenlose Erstberatung prüfen. Vertriebsdaten und Fallbeispiele sind fiktiv. Die Demo ist in JavaScript umgesetzt, ohne Power-BI-Konto.
 - Kundenreferenzen in site/referenzen.html und site/en-referenzen.html eintragen. Im Quelltext steht unter REFERENZEN eine auskommentierte Kopiervorlage. Den Abschnitt von <section bis einschließlich </section> oberhalb des Kommentars einfügen, Platzhalter vollständig ersetzen und für weitere Referenzen wiederholen. Keine vertraulichen Angaben in die öffentlichen Dateien schreiben.
 - Inhalte direkt in den HTML-Dateien ändern. en- kennzeichnet Englisch. Gemeinsames Design in styles.css, Animation, Beispieldaten und Formular in app.js.
@@ -36,3 +36,5 @@ Die eigenständige Vorschau enthält archivierte Daten. Die veröffentlichte Kar
 Lokaler Test mit python3 pulse.py im Projektverzeichnis. In GitHub Actions nach dem ersten Lauf auf Warnungen prüfen. Die öffentliche pulse.json enthält unter security die aktuellen Zähler oder bei Ausfall null und eine Archivkopie. Der Internetverkehr wird separat über IXP Manager abgefragt. Für die Veröffentlichung die Nutzungsbedingungen der Datenquellen prüfen.
 
 Für Internetverkehr werden INEX, BNIX und FL-IX abgefragt. Tagesreihen ohne verwertbare Werte oder mit einem Spitzenzeitpunkt älter als 26 Stunden werden ausgeblendet. Der sichtbare Zeitstempel gibt den Abruf an.
+
+Direktkontakt auf der Startseite und im Impressum in beiden Sprachen pflegen. Projektanfragen gehen an info@acusberatung.de, Buchhaltung an buchhaltung@acusberatung.de.
